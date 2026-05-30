@@ -1,0 +1,3 @@
+# This file keeps the uploads directory tracked by Git
+# without exposing any user-uploaded images or personal data.
+# All actual uploaded files are excluded via .gitignore
